@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reelready"
+version = "0.1.0"
+description = "Check (and fix) vertical videos before uploading to Reels, Shorts, or TikTok"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Arfat Basharat Rather" },
+]
+keywords = ["video", "reels", "shorts", "tiktok", "ffmpeg", "creator-tools"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = []
+
+[project.scripts]
+reelready = "reelready.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/johncena819743-del/reelready"
+Issues = "https://github.com/johncena819743-del/reelready/issues"
+
+[tool.setuptools.packages.find]
+include = ["reelready*"]
